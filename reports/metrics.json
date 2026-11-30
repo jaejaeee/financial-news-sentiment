@@ -1,0 +1,39 @@
+{
+  "n_sentences": 3448,
+  "label_share": {
+    "neutral": 0.621,
+    "positive": 0.257,
+    "negative": 0.122
+  },
+  "best_model": "VADER + Logistic Regression",
+  "results": {
+    "VADER (no training)": {
+      "test_macro_f1": 0.5181,
+      "test_accuracy": 0.5754
+    },
+    "Naive Bayes": {
+      "cv_macro_f1_mean": 0.7335,
+      "cv_macro_f1_std": 0.0171,
+      "test_macro_f1": 0.7717,
+      "test_accuracy": 0.8304
+    },
+    "Logistic Regression": {
+      "cv_macro_f1_mean": 0.7987,
+      "cv_macro_f1_std": 0.0187,
+      "test_macro_f1": 0.8206,
+      "test_accuracy": 0.8652
+    },
+    "Linear SVM": {
+      "cv_macro_f1_mean": 0.8066,
+      "cv_macro_f1_std": 0.0112,
+      "test_macro_f1": 0.8193,
+      "test_accuracy": 0.8681
+    },
+    "VADER + Logistic Regression": {
+      "cv_macro_f1_mean": 0.8195,
+      "cv_macro_f1_std": 0.0131,
+      "test_macro_f1": 0.8502,
+      "test_accuracy": 0.8812
+    }
+  }
+}

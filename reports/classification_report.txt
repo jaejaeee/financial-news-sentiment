@@ -1,0 +1,11 @@
+VADER + Logistic Regression
+
+              precision    recall  f1-score   support
+
+    negative      0.857     0.786     0.820        84
+     neutral      0.900     0.942     0.920       428
+    positive      0.842     0.781     0.810       178
+
+    accuracy                          0.881       690
+   macro avg      0.866     0.836     0.850       690
+weighted avg      0.880     0.881     0.880       690
